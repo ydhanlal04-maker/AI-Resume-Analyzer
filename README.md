@@ -13,6 +13,10 @@ An AI-powered Resume Analyzer built using Python, Streamlit, and Llama 3.2. This
 - Download analysis reports as PDF.
 - Simple and interactive Streamlit dashboard.
 
+## Application Dashboard
+
+![AI Resume Analyzer Dashboard](dashboard.png)
+
 ## Technologies Used
 
 - Python
@@ -28,6 +32,7 @@ AI-Resume-Analyzer/
 │
 ├── app.py
 ├── analyzer.py
+├── dashboard.png
 ├── requirements.txt
 ├── README.md
 ├── create_resume.py
